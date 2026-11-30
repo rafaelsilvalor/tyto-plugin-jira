@@ -15,8 +15,8 @@ importers:
         specifier: ^26.6.2
         version: 26.6.5
       '@tyto/plugin-api':
-        specifier: npm:@rafaelsilvalor/tyto-plugin-api@^0.27.0
-        version: '@rafaelsilvalor/tyto-plugin-api@0.27.0'
+        specifier: npm:@rafaelsilvalor/tyto-plugin-api@^0.33.1
+        version: '@rafaelsilvalor/tyto-plugin-api@0.33.1'
       eslint:
         specifier: ^10.11.0
         version: 10.13.0
@@ -306,17 +306,17 @@ packages:
   '@oxc-project/types@0.155.0':
     resolution: {integrity: sha512-SeE8JPwW1xs1tHeNycjUtUBdhorRa8o4jlvjwk49R7/Z291i+4DQa7JJIgOm/TaYQZx+QrPQbVJ/9c8dMIZN8Q==}
 
-  '@rafaelsilvalor/tyto-brief-lang@0.12.5':
-    resolution: {integrity: sha512-xP20jRlkpzRdY+ERRu83G+y1fi55hpGe2qSmvh5NO1K2WXFgAqap9mAYNQYa3eMnSjC621I9gNc+zn81aiG5UA==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-brief-lang/0.12.5/3f44b31d581cad8b3bf6add8d8ec063f47b8af16}
+  '@rafaelsilvalor/tyto-brief-lang@0.12.14':
+    resolution: {integrity: sha512-F0JfMmBOXvrUEz93MKqKDo7EsuSghIgZuspASWsywu0ciGdGNPGGT7ZP4evVQI3e1gost/B+NmdguwOW0CcnQg==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-brief-lang/0.12.14/9a66f4a630447567b01984dc820be9e4aea06706}
 
-  '@rafaelsilvalor/tyto-core@0.54.0':
-    resolution: {integrity: sha512-LdSUveaH4/oHVrfvytUb/2fivBAvOo9jXk/hFO6+wEHsXxtaiOdmEaAf9/L0SmbfS9QdvDjBJLQeFjEjXaMkuQ==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-core/0.54.0/9af1c14054a80407acb32aac5d9606ce2c7e432c}
+  '@rafaelsilvalor/tyto-core@0.62.0':
+    resolution: {integrity: sha512-PpW0+VWG5r01DEXmaEBSbVf8RL6+KwOun3cik5IN6xWfsJGEJ3+8BTHQ0adUWZkw/n2aLJ/TjW8LBKx+VUvU3Q==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-core/0.62.0/675966e56d14a928a02697859753a99592c8ca00}
 
-  '@rafaelsilvalor/tyto-plugin-api@0.27.0':
-    resolution: {integrity: sha512-iiSagGsvardGZQBiZMda4E1pOs80YGA3h5bdWC4snOAKAM3d7hcziY6TsJS9nV2V23vNFpOcVR+4ib3d1a1jnQ==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-plugin-api/0.27.0/399e57179864101a092264489edb008cf097e01d}
+  '@rafaelsilvalor/tyto-plugin-api@0.33.1':
+    resolution: {integrity: sha512-X2VwW/pUn4AUlmdVbAWvCD6t6w2DKsCGHGAmTsTYZ0jd9Etg48HYkxqNyd9roICId0gTMfJ8swj9Oe0lZ+Uq+g==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-plugin-api/0.33.1/4101d90893367d77c3439e70dd924284f2605339}
 
-  '@rafaelsilvalor/tyto-recipe@0.14.1':
-    resolution: {integrity: sha512-xRs9KGtrDb8zVnDDe3FMTG5oGVxur7KGAqKXoH9vg5SlTGQ1ejOL0m67QRao/vuZBdf4NTOwPdo492opViL8Iw==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-recipe/0.14.1/cfebca4e8b559e6f89b2f50de2c292ece69ea07c}
+  '@rafaelsilvalor/tyto-recipe@0.14.10':
+    resolution: {integrity: sha512-jjVGcw6+U5tilwaRRn/Aalq/2saIqGFZuQ7A0Se9t6shx0LiYFdWRBJ7PQ3/iml4zfBserHvt1uUddaDoRs25Q==, tarball: https://npm.pkg.github.com/download/@rafaelsilvalor/tyto-recipe/0.14.10/3e61996a10d8915996b9fdaa3a367ea9cfd9dcce}
 
   '@rolldown/binding-android-arm-eabi@1.2.15':
     resolution: {integrity: sha512-aLcgK9gIJ3YRvrrtfSBbRa27F5WrpiTaPulnFpsHPxpUHgFlSgnU4854MHwoRGEBhfRJDWCS2WQ7lIjskE9Olw==}
@@ -1545,31 +1545,31 @@ snapshots:
 
   '@oxc-project/types@0.155.0': {}
 
-  '@rafaelsilvalor/tyto-brief-lang@0.12.5':
+  '@rafaelsilvalor/tyto-brief-lang@0.12.14':
     dependencies:
       '@lezer/common': 1.5.5
       '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.12
-      '@tyto/core': '@rafaelsilvalor/tyto-core@0.54.0'
+      '@tyto/core': '@rafaelsilvalor/tyto-core@0.62.0'
       yaml: 2.9.1
 
-  '@rafaelsilvalor/tyto-core@0.54.0':
+  '@rafaelsilvalor/tyto-core@0.62.0':
     dependencies:
       fontkit: 2.0.4
       yaml: 2.9.1
       zod: 4.6.7
 
-  '@rafaelsilvalor/tyto-plugin-api@0.27.0':
+  '@rafaelsilvalor/tyto-plugin-api@0.33.1':
     dependencies:
-      '@tyto/core': '@rafaelsilvalor/tyto-core@0.54.0'
-      '@tyto/recipe': '@rafaelsilvalor/tyto-recipe@0.14.1'
+      '@tyto/core': '@rafaelsilvalor/tyto-core@0.62.0'
+      '@tyto/recipe': '@rafaelsilvalor/tyto-recipe@0.14.10'
       yaml: 2.9.1
       zod: 4.6.7
 
-  '@rafaelsilvalor/tyto-recipe@0.14.1':
+  '@rafaelsilvalor/tyto-recipe@0.14.10':
     dependencies:
-      '@tyto/brief-lang': '@rafaelsilvalor/tyto-brief-lang@0.12.5'
-      '@tyto/core': '@rafaelsilvalor/tyto-core@0.54.0'
+      '@tyto/brief-lang': '@rafaelsilvalor/tyto-brief-lang@0.12.14'
+      '@tyto/core': '@rafaelsilvalor/tyto-core@0.62.0'
       jsonc-parser: 3.3.1
       zod: 4.6.7
 
